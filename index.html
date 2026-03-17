@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>85 Editorial | Content &amp; Marketing Strategy</title>
+  <meta name="description" content="コンテンツ設計・制作とマーケティング戦略設計支援。20年以上のデジタルメディア経験を持つプロデューサーによる一気通貫のサポート。">
+  <meta property="og:title" content="85 Editorial | Content &amp; Marketing Strategy">
+  <meta property="og:description" content="コンテンツ設計・制作とマーケティング戦略設計支援。">
+  <meta property="og:type" content="website">
+  <!-- OGP / SNS card -->
+  <meta property="og:image" content="https://85editorial.com/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://85editorial.com/ogp.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:       #2d3f52;
+      --navy-mid:   #3d5168;
+      --navy-light: #5a7494;
+      --navy-pale:  #c8d4e0;
+      --navy-bg:    #f0f4f7;
+      --white:      #ffffff;
+      --text:       #1a2530;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    /* ── LAYOUT ── */
+    .site {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+    /* ── NAV ── */
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--navy-pale);
+    }
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+    }
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .logo-name {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+    }
+    .logo-sub {
+      font-size: 10px;
+      color: var(--navy-light);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+    }
+    .nav-links a {
+      font-size: 13px;
+      color: var(--navy-light);
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--navy); }
+    /* ── HERO ── */
+    .hero {
+      margin: 32px 0;
+      background: #344f66;
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+      min-height: 280px;
+      display: flex;
+      align-items: center;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .hero-bg svg {
+      position: absolute;
+      right: -20px;
+      top: -20px;
+      width: 640px;
+      height: 420px;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 60px 56px;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: var(--navy-pale);
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero-title {
+      font-size: 36px;
+      font-weight: 500;
+      line-height: 1.3;
+      color: var(--white);
+      margin-bottom: 20px;
+      max-width: 520px;
+    }
+    .hero-title em {
+      font-style: normal;
+      color: var(--navy-pale);
+    }
+    .hero-body {
+      font-size: 15px;
+      color: var(--navy-pale);
+      line-height: 1.8;
+      max-width: 480px;
+      margin-bottom: 36px;
+    }
+    .hero-cta {
+      display: inline-block;
+      font-size: 13px;
+      color: var(--white);
+      border: 1px solid rgba(255,255,255,0.4);
+      padding: 10px 24px;
+      border-radius: 6px;
+      transition: background 0.15s;
+    }
+    .hero-cta:hover { background: rgba(255,255,255,0.1); }
+    /* ── SECTION COMMON ── */
+    .section { padding: 64px 0; }
+    .section-label {
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      color: var(--navy-light);
+      text-transform: uppercase;
+      border-left: 2px solid var(--navy);
+      padding-left: 10px;
+      margin-bottom: 36px;
+      display: block;
+    }
+    /* ── SERVICES ── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .service-card {
+      background: var(--navy-bg);
+      border-radius: 10px;
+      padding: 32px;
+      border: 1px solid var(--navy-pale);
+    }
+    .service-num {
+      font-size: 10px;
+      color: var(--navy-light);
+      letter-spacing: 0.12em;
+      margin-bottom: 14px;
+    }
+    .service-name {
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--navy);
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+    .service-desc {
+      font-size: 13px;
+      color: var(--navy-mid);
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+    .service-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 11px;
+      color: var(--navy-mid);
+      border: 1px solid var(--navy-pale);
+      padding: 4px 10px;
+      border-radius: 20px;
+      background: var(--white);
+    }
+    /* ── PROFILE ── */
+    .profile-section {
+      padding: 64px 0;
+      border-top: 1px solid var(--navy-pale);
+    }
+    .profile-inner {
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .profile-name {
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .profile-title-sub {
+      font-size: 12px;
+      color: var(--navy-light);
+      margin-bottom: 24px;
+    }
+    .career-list { display: flex; flex-direction: column; gap: 14px; }
+    .career-item strong {
+      font-size: 10px;
+      color: var(--navy-light);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 3px;
+    }
+    .career-item span {
+      font-size: 12px;
+      color: var(--navy-mid);
+      line-height: 1.6;
+    }
+    .profile-body {
+      font-size: 14px;
+      color: var(--navy-mid);
+      line-height: 1.85;
+    }
+    .profile-body p { margin-bottom: 16px; }
+    .profile-body p:last-child { margin-bottom: 0; }
+    .pull-quote {
+      border-left: 2px solid var(--navy);
+      padding-left: 16px;
+      margin: 24px 0;
+      font-size: 14px;
+      color: var(--navy);
+      line-height: 1.7;
+    }
+    /* ── WORKS ── */
+    .works-section {
+      padding: 64px 0;
+      border-top: 1px solid var(--navy-pale);
+    }
+    .work-row {
+      display: grid;
+      grid-template-columns: 110px 1fr 120px;
+      align-items: baseline;
+      gap: 16px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--navy-pale);
+    }
+    .work-row:first-of-type { border-top: 1px solid var(--navy-pale); }
+    .work-cat {
+      font-size: 10px;
+      color: var(--navy-light);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .work-title {
+      font-size: 13px;
+      color: var(--navy);
+      line-height: 1.55;
+    }
+    .work-title small {
+      display: block;
+      font-size: 11px;
+      color: var(--navy-light);
+      margin-top: 4px;
+      line-height: 1.55;
+    }
+    .work-type {
+      font-size: 11px;
+      color: var(--navy-light);
+      text-align: right;
+    }
+    /* ── CONTACT ── */
+    .contact-section {
+      padding: 64px 0;
+      border-top: 1px solid var(--navy-pale);
+    }
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+    .contact-heading {
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .contact-body {
+      font-size: 13px;
+      color: var(--navy-mid);
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+    .contact-email {
+      display: block;
+      font-size: 13px;
+      color: var(--navy);
+      border: 1px solid var(--navy-pale);
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-align: center;
+      background: var(--navy-bg);
+      transition: background 0.15s;
+    }
+    .contact-email:hover { background: var(--navy-pale); }
+    /* FORM */
+    .form-row { margin-bottom: 12px; }
+    .form-row label {
+      font-size: 11px;
+      color: var(--navy-light);
+      display: block;
+      margin-bottom: 5px;
+      letter-spacing: 0.06em;
+    }
+    .form-row input,
+    .form-row textarea {
+      width: 100%;
+      font-size: 13px;
+      font-family: 'Inter', sans-serif;
+      padding: 9px 12px;
+      border: 1px solid var(--navy-pale);
+      border-radius: 6px;
+      background: var(--white);
+      color: var(--navy);
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .form-row input:focus,
+    .form-row textarea:focus {
+      border-color: var(--navy-light);
+    }
+    .form-row textarea { height: 90px; resize: none; }
+    .form-submit {
+      width: 100%;
+      margin-top: 4px;
+      padding: 11px 24px;
+      font-size: 13px;
+      font-family: 'Inter', sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .form-submit:hover { background: var(--navy-mid); }
+    /* ── FOOTER ── */
+    .footer {
+      padding: 28px 0;
+      border-top: 1px solid var(--navy-pale);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .footer-copy {
+      font-size: 11px;
+      color: var(--navy-light);
+    }
+    .footer-logo {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--navy-light);
+    }
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .site { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hero-content { padding: 40px 28px; }
+      .hero-title { font-size: 26px; }
+      .hero-body { font-size: 14px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .profile-inner { grid-template-columns: 1fr; gap: 32px; }
+      .work-row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+      .work-type { text-align: left; }
+      .contact-inner { grid-template-columns: 1fr; gap: 36px; }
+      .footer { flex-direction: column; gap: 8px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+<div class="site">
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="logo-wrap">
+      <div class="logo-text">
+        <span class="logo-name">85 Editorial</span>
+        <span class="logo-sub">Content &amp; Marketing Strategy</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#works">Works</a>
+      <a href="#profile">Profile</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </nav>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <!-- 8: top circle -->
+          <path id="eight-top" d="M 90,60 m -58,0 a 58,58 0 1,1 116,0 a 58,58 0 1,1 -116,0"/>
+          <!-- 8: bottom circle -->
+          <path id="eight-bot" d="M 90,190 m -72,0 a 72,72 0 1,1 144,0 a 72,72 0 1,1 -144,0"/>
+          <!-- 5: top bar + curve -->
+          <path id="five-shape" d="M 300,30 L 420,30 M 300,30 L 300,140 Q 300,140 310,140 L 390,140 Q 435,140 435,185 L 435,210 Q 435,270 375,270 L 310,270 Q 270,270 265,230"/>
+        </defs>
+        <!-- ghost 85 far left, very faint -->
+        <g transform="translate(-60, 60) scale(1.15)" opacity="0.12">
+          <circle cx="90" cy="60" r="58" fill="none" stroke="white" stroke-width="34"/>
+          <circle cx="90" cy="190" r="72" fill="none" stroke="white" stroke-width="34"/>
+          <path d="M 220,20 L 320,20 M 220,20 L 220,110 Q 220,110 228,110 L 300,110 Q 338,110 338,148 L 338,168 Q 338,212 290,212 L 232,212 Q 202,212 198,180" fill="none" stroke="white" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <!-- mid 8 — large, center-right, medium opacity -->
+        <g transform="translate(200, 10) scale(1.55)" opacity="0.28">
+          <circle cx="90" cy="60" r="58" fill="none" stroke="white" stroke-width="28"/>
+          <circle cx="90" cy="190" r="72" fill="none" stroke="white" stroke-width="28"/>
+        </g>
+        <!-- mid 5 — right of mid 8 -->
+        <g transform="translate(380, 0) scale(1.4)" opacity="0.28">
+          <path d="M 55,22 L 145,22 M 55,22 L 55,110 Q 55,110 63,110 L 128,110 Q 163,110 163,145 L 163,165 Q 163,208 122,208 L 65,208 Q 38,208 34,178" fill="none" stroke="white" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <!-- foreground 8 — right side, large, brightest -->
+        <g transform="translate(320, -10) scale(1.85)" opacity="0.55">
+          <circle cx="90" cy="60" r="58" fill="none" stroke="white" stroke-width="22"/>
+          <circle cx="90" cy="190" r="72" fill="none" stroke="white" stroke-width="22"/>
+        </g>
+        <!-- foreground 5 — far right, cropped by overflow:hidden -->
+        <g transform="translate(530, -15) scale(1.85)" opacity="0.55">
+          <path d="M 55,22 L 145,22 M 55,22 L 55,110 Q 55,110 63,110 L 128,110 Q 163,110 163,145 L 163,165 Q 163,208 122,208 L 65,208 Q 38,208 34,178" fill="none" stroke="white" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <!-- bottom-left partial 8 -->
+        <g transform="translate(-80, 230) scale(1.3)" opacity="0.32">
+          <circle cx="90" cy="60" r="58" fill="none" stroke="white" stroke-width="26"/>
+          <circle cx="90" cy="190" r="72" fill="none" stroke="white" stroke-width="26"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Editorial Thinking × Marketing Logic</p>
+      <h1 class="hero-title">物語の力で、<br><em>事業の成果を動かす。</em></h1>
+      <p class="hero-body">20年以上のデジタルメディア・マーケティング経験をベースに、コンテンツの設計・制作から戦略立案まで一気通貫でご支援します。</p>
+      <a href="#services" class="hero-cta">サービスを見る →</a>
+    </div>
+  </section>
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <span class="section-label">Services</span>
+    <div class="services-grid">
+      <div class="service-card">
+        <p class="service-num">01</p>
+        <h2 class="service-name">コンテンツ設計<br>&amp; 制作（執筆）</h2>
+        <p class="service-desc">読者の「ジョブ」を起点に、共感を生む記事・コンテンツを設計・制作します。戦略から原稿まで、編集長経験に裏打ちされた一気通貫の制作フローを提供。</p>
+        <div class="service-tags">
+          <span class="tag">記事企画・執筆</span>
+          <span class="tag">編集・校正</span>
+          <span class="tag">コンテンツ構造設計</span>
+          <span class="tag">SEO / AIO対応</span>
+          <span class="tag">ペルソナ設計</span>
+        </div>
+      </div>
+      <div class="service-card">
+        <p class="service-num">02</p>
+        <h2 class="service-name">マーケティング<br>戦略設計支援</h2>
+        <p class="service-desc">ブランド再定義・KPI設計・予算配分の論理的設計から、PDCAサイクルの構築・内製化支援まで。クライアントが自走できる体制をつくります。</p>
+        <div class="service-tags">
+          <span class="tag">ブランド戦略</span>
+          <span class="tag">KPI設計</span>
+          <span class="tag">GA4解析</span>
+          <span class="tag">内製化支援</span>
+          <span class="tag">メディア立ち上げ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- PROFILE -->
+  <section class="profile-section" id="profile">
+    <span class="section-label">Profile</span>
+    <div class="profile-inner">
+      <div>
+        <h3 class="profile-name">谷古宇 浩司</h3>
+        <p class="profile-title-sub">Producer / Editor</p>
+        <div class="career-list">
+          <div class="career-item">
+            <strong>現在</strong>
+            <span>株式会社アンドストーリー<br>プロデューサー</span>
+          </div>
+          <div class="career-item">
+            <strong>前職</strong>
+            <span>株式会社リスペクト<br>執行役員</span>
+          </div>
+          <div class="career-item">
+            <strong>編集長歴</strong>
+            <span>Business Insider Japan<br>DIGIDAY 日本版<br>ITmedia エンタープライズ</span>
+          </div>
+        </div>
+      </div>
+      <div class="profile-body">
+        <p>Webメディアの黎明期から、コンテンツ編集とメディア事業開発に従事。DIGIDAYやBusiness Insider Japanなど世界的メディアの日本版立ち上げを統括し、現在はB2Bマーケティングのコンサルティング・プロデュースを手がけています。</p>
+        <div class="pull-quote">「読者の心を動かすストーリー制作力」と「論理的な成果へのコミットメント」——この二軸を高度に融合させたプロデューススタイルが最大の特徴です。</div>
+        <p>法政大学文学部哲学科卒。HubSpot / GA4 / Salesforce / WordPress 活用可能。英語・フランス語対応。</p>
+      </div>
+    </div>
+  </section>
+  <!-- WORKS -->
+  <section class="works-section" id="works">
+    <span class="section-label">Selected Works</span>
+    <div class="work-row">
+      <span class="work-cat">ブランディング</span>
+      <span class="work-title">建材メーカー — 全国47都道府県を舞台にしたドキュメンタリーシリーズ企画・設計
+        <small>製品ではなく「使う人の物語」を描く共感型コンテンツ戦略</small>
+      </span>
+      <span class="work-type">コンテンツ設計・戦略</span>
+    </div>
+    <div class="work-row">
+      <span class="work-cat">メディア戦略</span>
+      <span class="work-title">専門職能団体 — 会員限定誌から実務メディアへの転換設計
+        <small>読者の「ジョブ」に基づく統合ペルソナ設計・三層記事構造の確立</small>
+      </span>
+      <span class="work-type">コンテンツ設計</span>
+    </div>
+    <div class="work-row">
+      <span class="work-cat">コンバージョン</span>
+      <span class="work-title">私立大学 — オープンキャンパス申込率40%改善を目標としたデジタルマーケティング再設計
+        <small>GA4による行動可視化・A/Bテスト・導線最適化</small>
+      </span>
+      <span class="work-type">戦略設計</span>
+    </div>
+    <div class="work-row">
+      <span class="work-cat">AIO / SEO</span>
+      <span class="work-title">食品メーカー — 次世代検索環境（生成AI・音声）対応コンテンツ構造設計
+        <small>Schema.org実装・音声アシスタント最適化・AI時代のコンテンツ戦略</small>
+      </span>
+      <span class="work-type">コンテンツ設計</span>
+    </div>
+    <div class="work-row">
+      <span class="work-cat">内製化支援</span>
+      <span class="work-title">技術系中堅企業 — 2ヶ月でのマーケティング内製化・CPA半減プログラム
+        <small>運用マニュアル整備・Google広告内製化・外部依存からの脱却</small>
+      </span>
+      <span class="work-type">戦略設計</span>
+    </div>
+    <div class="work-row">
+      <span class="work-cat">コミュニティ</span>
+      <span class="work-title">非営利財団 — 寄付者エンゲージメント設計・マンスリー転換KPIサイクル構築
+        <small>社会課題インタビューを軸にした長期関係構築のコンテンツ設計</small>
+      </span>
+      <span class="work-type">コンテンツ設計・戦略</span>
+    </div>
+  </section>
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <span class="section-label">Contact</span>
+    <div class="contact-inner">
+      <div>
+        <h2 class="contact-heading">お問い合わせ</h2>
+        <p class="contact-body">コンテンツ制作・マーケティング戦略のご相談は、メールまたはフォームからお気軽にどうぞ。<br><br>初回相談は無料で承ります。</p>
+        <a href="mailto:info@85editorial.com" class="contact-email">info@85editorial.com</a>
+      </div>
+      <div>
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-row">
+            <label>お名前・会社名</label>
+            <input type="text" name="name" placeholder="山田 太郎 / 株式会社〇〇" required>
+          </div>
+          <div class="form-row">
+            <label>メールアドレス</label>
+            <input type="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-row">
+            <label>ご相談内容</label>
+            <textarea name="message" placeholder="コンテンツ制作のご依頼、戦略設計のご相談など…" required></textarea>
+          </div>
+          <button type="submit" class="form-submit">送信する</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span class="footer-copy">© 2026 85 Editorial. All rights reserved.</span>
+    <span class="footer-logo">85 EDITORIAL</span>
+  </footer>
+</div>
+</body>
+</html>
